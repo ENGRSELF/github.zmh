@@ -1,0 +1,13 @@
+# 忽略临时文件
+*.tmp
+*.temp
+
+# 忽略编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略系统文件
+Thumbs.db
+.DS_Store
